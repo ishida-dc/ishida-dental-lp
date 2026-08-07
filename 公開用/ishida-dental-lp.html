@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大船駅徒歩2分の歯医者｜石田歯科クリニック【新患受付中】</title>
+<meta name="description" content="鎌倉市大船の石田歯科クリニック。JR大船駅東口徒歩2分。開院38年、インプラント治療20年以上・CT完備・保険で白い歯（CAD/CAM冠）・キャッシュレス決済対応。初診随時受付中、Web予約可能です。">
+<style>
+  :root{
+    --main:#3aa0ac;
+    --main-dark:#2b7f8a;
+    --accent:#ff8a3d;
+    --bg-soft:#f4faf9;
+    --text:#2b3438;
+    --line:#e2ece9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+    color:var(--text);
+    line-height:1.8;
+    background:#fff;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px;}
+  h2{font-size:26px;text-align:center;color:var(--main-dark);margin-bottom:8px;}
+  h2 span{display:block;font-size:13px;letter-spacing:2px;color:var(--main);font-weight:600;margin-bottom:6px;}
+  .section{padding:56px 0;}
+  .section.alt{background:var(--bg-soft);}
+  .lead{text-align:center;color:#5a6a6d;margin-bottom:36px;font-size:15px;}
+
+  /* Header / Sticky CTA */
+  .top-info{background:var(--main-dark);color:#fff;font-size:12px;text-align:center;padding:6px 10px;}
+  header.site-header{
+    background:#fff;border-bottom:1px solid var(--line);padding:12px 0;
+  }
+  header.site-header .wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;}
+  .logo{font-size:18px;font-weight:700;color:var(--main-dark);}
+  .logo small{display:block;font-size:11px;font-weight:400;color:#7a8a8d;}
+  .header-cta{display:flex;gap:8px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    padding:12px 20px;border-radius:6px;font-weight:700;font-size:14px;
+    transition:opacity .15s;
+  }
+  .btn:hover{opacity:.85;}
+  .btn-tel{background:var(--accent);color:#fff;}
+  .btn-web{background:var(--main);color:#fff;}
+  .btn-outline{border:2px solid #fff;color:#fff;}
+
+  /* Hero */
+  .hero{
+    position:relative;
+    min-height:520px;
+    display:flex;align-items:flex-end;
+    background:
+      linear-gradient(180deg, rgba(35,40,42,.55) 0%, rgba(35,40,42,.4) 55%, rgba(35,40,42,.65) 100%),
+      url('clinic-waitingroom.png') center 30% / cover no-repeat;
+    padding:60px 0 44px;
+  }
+  .hero .wrap{position:relative;width:100%;}
+  .hero-text{max-width:640px;}
+  .hero-badge{display:inline-block;background:rgba(255,255,255,.95);color:var(--main-dark);box-shadow:0 4px 14px rgba(0,0,0,.25);
+    padding:6px 16px;border-radius:20px;font-size:12px;font-weight:700;margin-bottom:16px;letter-spacing:1px;}
+  .hero h1{font-size:29px;line-height:1.5;margin-bottom:14px;font-weight:800;color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.5),0 6px 20px rgba(0,0,0,.35);}
+  .hero h1 em{display:block;font-style:normal;color:#ffcb7d;font-size:33px;}
+  .hero p.sub{font-size:14.5px;color:#fff;font-weight:600;margin-bottom:22px;text-shadow:0 2px 6px rgba(0,0,0,.45);}
+  .hero-points{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;}
+  .hero-points span{background:rgba(255,255,255,.95);color:var(--main-dark);box-shadow:0 4px 12px rgba(0,0,0,.2);padding:7px 14px;border-radius:6px;font-size:12.5px;font-weight:700;}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;}
+  .hero-cta .btn{padding:16px 26px;font-size:16px;}
+
+  /* Trust bar */
+  .trust-bar{background:#fff;border-bottom:1px solid var(--line);padding:18px 0;}
+  .trust-bar .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:14px;text-align:center;}
+  .trust-bar .item{flex:1 1 130px;}
+  .trust-bar .num{font-size:24px;font-weight:800;color:var(--main-dark);}
+  .trust-bar .num small{font-size:12px;font-weight:600;}
+  .trust-bar .label{font-size:12px;color:#6b7a7d;}
+
+  /* Reasons grid */
+  .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .reason-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 18px;text-align:center;}
+  .reason-card .icon{width:56px;height:56px;margin:0 auto 14px;}
+  .reason-card h3{font-size:15.5px;color:var(--main-dark);margin-bottom:8px;}
+  .reason-card p{font-size:13px;color:#5a6a6d;}
+  .reason-num{display:inline-block;background:var(--main);color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;font-size:13px;font-weight:700;margin-bottom:10px;}
+
+  /* Photo carousel */
+  .carousel{position:relative;overflow:hidden;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.12);}
+  .carousel-track{display:flex;transition:transform .5s ease;}
+  .carousel-slide{flex:0 0 100%;}
+  .carousel-slide img{width:100%;height:420px;object-fit:cover;display:block;}
+  .carousel-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);
+    border:none;width:42px;height:42px;border-radius:50%;font-size:18px;line-height:1;cursor:pointer;
+    color:var(--main-dark);box-shadow:0 4px 12px rgba(0,0,0,.2);}
+  .carousel-btn:hover{background:#fff;}
+  .carousel-btn.prev{left:14px;}
+  .carousel-btn.next{right:14px;}
+  .carousel-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;}
+  .carousel-dots span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer;display:block;}
+  .carousel-dots span.active{background:#fff;}
+
+  /* Doctor */
+  .doctor{display:flex;gap:28px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;}
+  .doctor img{width:150px;border-radius:10px;flex-shrink:0;}
+  .doctor h3{color:var(--main-dark);font-size:19px;margin-bottom:6px;}
+  .doctor ul{font-size:13px;color:#5a6a6d;padding-left:18px;margin-top:10px;}
+  .doctor ul li{margin-bottom:3px;}
+
+  /* Flow */
+  .flow{display:flex;flex-direction:column;gap:0;}
+  .flow-step{display:flex;gap:18px;padding:18px 0;border-bottom:1px dashed var(--line);}
+  .flow-step:last-child{border-bottom:none;}
+  .flow-num{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--main);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;}
+  .flow-step h4{font-size:15px;color:var(--main-dark);margin-bottom:4px;}
+  .flow-step p{font-size:13.5px;color:#5a6a6d;}
+
+  /* Price note (unused, kept for reference) */
+  .price-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;}
+  .price-box table{width:100%;border-collapse:collapse;font-size:13.5px;}
+  .price-box th,.price-box td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;}
+  .price-box th{color:var(--main-dark);width:40%;}
+  .note-tag{display:inline-block;background:#fff1e5;color:var(--accent);border-radius:5px;padding:2px 8px;font-size:11px;font-weight:700;margin-left:6px;}
+
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);padding:16px 0;}
+  .faq-q{font-weight:700;color:var(--main-dark);font-size:14.5px;display:flex;gap:8px;}
+  .faq-q::before{content:"Q";color:var(--accent);font-size:15px;}
+  .faq-a{font-size:13.5px;color:#5a6a6d;margin-top:8px;display:flex;gap:8px;}
+  .faq-a::before{content:"A";color:var(--main);font-weight:700;}
+
+  /* Access */
+  .access-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  .access-table td{padding:8px 0;font-size:13.5px;border-bottom:1px solid var(--line);}
+  .access-table td:first-child{color:var(--main-dark);font-weight:700;width:90px;vertical-align:top;}
+  .map-frame{border-radius:10px;overflow:hidden;border:1px solid var(--line);height:100%;min-height:220px;}
+  .map-frame iframe{width:100%;height:100%;min-height:220px;border:0;}
+
+  /* Final CTA */
+  .final-cta{background:linear-gradient(135deg,#2b7f8a,#3aa0ac);color:#fff;text-align:center;padding:50px 0;}
+  .final-cta h2{color:#fff;}
+  .final-cta h2 span{color:#ffe0b3;}
+  .final-cta .btn{padding:18px 30px;font-size:17px;}
+  .final-cta-buttons{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:22px;}
+
+  /* Sticky bottom bar (mobile) */
+  .sticky-bar{
+    position:fixed;bottom:0;left:0;right:0;display:none;
+    background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 12px rgba(0,0,0,.08);
+    z-index:50;padding:8px;gap:8px;
+  }
+  .sticky-bar .btn{flex:1;padding:13px 8px;font-size:13.5px;}
+
+  footer{background:#12313a;color:#c9dad9;padding:34px 0 90px;font-size:12.5px;text-align:center;}
+  footer .fname{color:#fff;font-weight:700;margin-bottom:6px;font-size:14px;}
+  footer a{text-decoration:underline;}
+
+  @media (max-width:760px){
+    .reasons{grid-template-columns:repeat(2,1fr);}
+    .carousel-slide img{height:260px;}
+    .doctor{flex-direction:column;text-align:center;}
+    .doctor ul{text-align:left;}
+    .access-grid{grid-template-columns:1fr;}
+    .hero h1{font-size:24px;}
+    .hero h1 em{font-size:27px;}
+    .hero{min-height:420px;padding:36px 0;background:
+      linear-gradient(180deg, rgba(35,40,42,.6) 0%, rgba(35,40,42,.55) 100%),
+      url('clinic-waitingroom.png') center 30% / cover no-repeat;}
+    .hero-text{max-width:none;}
+    .sticky-bar{display:flex;}
+    .header-cta{display:none;}
+    body{padding-bottom:0;}
+  }
+</style>
+</head>
+<body>
+
+<div class="top-info">初診随時受付中｜各種健康保険・生活保護取り扱い｜キャッシュレス決済対応</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-cta">
+      <a class="btn btn-tel" href="tel:0467473855">📞 電話で予約 0467-47-3855</a>
+      <a class="btn btn-web" href="http://www.supersaas.jp/schedule/idc/%E3%82%A2%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88" target="_blank" rel="noopener">🖥 Webで24時間予約</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="hero-badge">大船駅東口 徒歩2分の歯医者</span>
+      <h1>開院から38年、地域のかかりつけ<em>石田歯科クリニック</em></h1>
+      <p class="sub">「歯が痛い」だけでなく、「定期検診に行けていない」「白い歯にしたい」「インプラントを相談したい」まで。検査とご説明に時間をかけてひとりひとりに合った治療方針を決めていきます。</p>
+      <div class="hero-points">
+        <span>✓ 初診随時受け付け</span>
+        <span>✓ 各種保険診療対応</span>
+        <span>✓ キャッシュレス決済OK</span>
+        <span>✓ インプラント治療20年以上</span>
+        <span>✓ 平日19時まで診療</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-tel" href="tel:0467473855">📞 電話で予約 0467-47-3855</a>
+        <a class="btn btn-outline" href="http://www.supersaas.jp/schedule/idc/%E3%82%A2%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88" target="_blank" rel="noopener">🖥 Webで24時間予約</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <div class="wrap">
+    <div class="item"><div class="num">38<small>年</small></div><div class="label">地域での診療実績</div></div>
+    <div class="item"><div class="num">20<small>年+</small></div><div class="label">インプラント治療歴</div></div>
+    <div class="item"><div class="num">12<small>年+</small></div><div class="label">セレック審美歯科歴</div></div>
+    <div class="item"><div class="num">徒歩2<small>分</small></div><div class="label">JR大船駅東口から</div></div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <h2><span>REASONS TO CHOOSE</span>石田歯科クリニックが選ばれる5つの理由</h2>
+    <p class="lead">「何を相談していいかわからない」という方もお気軽に。まずはお口の状態とご希望を伺うところから始めます。</p>
+    <div class="reasons">
+      <div class="reason-card">
+        <div class="reason-num">1</div>
+        <h3>大船駅東口 徒歩2分</h3>
+        <p>石田ビル2Fにあり、通院しやすい駅近立地。お仕事帰りやお買い物のついでにも通いやすい場所です。</p>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">2</div>
+        <h3>歯科用CT完備で安全な検査</h3>
+        <p>インプラントをご検討の方はCT撮影無料。骨の状態を立体的に把握し、安全性を確認したうえで治療方針をご説明します。</p>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">3</div>
+        <h3>白い歯へのこだわり</h3>
+        <p>セラミック修復、ダイレクトボンディング、CAD/CAM冠（保険適応）と豊富な治療方法をご提案致します。銀歯に抵抗のある方はぜひ一度ご相談ください。</p>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">4</div>
+        <h3>お支払いはキャッシュレスも対応</h3>
+        <p>保険診療の窓口負担分も含め、クレジットカード・PayPay等のQRコード決済に対応。デンタルローンもご用意しています。</p>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">5</div>
+        <h3>痛みに配慮したレーザー治療</h3>
+        <p>Er:YAGレーザーを導入し、歯を削る治療の痛みや不快感の少ない処置にも対応しています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2><span>CLINIC</span>院内のご紹介</h2>
+    <p class="lead">清潔感のある落ち着いた院内で、リラックスして治療を受けていただけます。</p>
+    <div class="carousel" id="clinicCarousel">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-slide"><img src="clinic-entrance.png" alt="医院入口"></div>
+        <div class="carousel-slide"><img src="clinic-waitingroom.png" alt="待合室"></div>
+        <div class="carousel-slide"><img src="clinic-cerec-fixed.jpeg" alt="CEREC 審美治療 設備"></div>
+        <div class="carousel-slide"><img src="clinic-crowns-fixed.png" alt="CAD/CAM冠 治療症例"></div>
+      </div>
+      <button class="carousel-btn prev" aria-label="前の写真" onclick="carouselMove(-1)">&#10094;</button>
+      <button class="carousel-btn next" aria-label="次の写真" onclick="carouselMove(1)">&#10095;</button>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2><span>DOCTOR</span>先生の紹介</h2>
+    <div class="doctor">
+      <img src="doctor-ishida.jpeg" alt="院長 石田亮">
+      <div>
+        <h3>院長　石田 亮（いしだ あきら）</h3>
+        <p>1960年横浜生まれ。日本歯科大学卒業後、1987年に石田歯科クリニックを開院。以来、地域のかかりつけ歯科医として一般歯科からインプラント、審美歯科まで幅広く診療しています。事前の検査・カウンセリングに十分な時間をかけ、患者さまの立場に立った治療方針のご提案を心がけています。</p>
+        <ul>
+          <li>日本歯科医師会 会員</li>
+          <li>日本口腔インプラント学会 会員</li>
+          <li>AIAI国際インプラント学会 認定医</li>
+          <li>DGZI Japan section 認定医</li>
+          <li>JSCAD 会員</li>
+          <li>AHA BLS ヘルスケアプロバイダー</li>
+        </ul>
+      </div>
+    </div>
+    <div class="doctor" style="margin-top:24px;">
+      <img src="doctor-souta.jpeg" alt="非常勤 石田爽大">
+      <div>
+        <h3>非常勤（金曜日）　石田 爽大（いしだ そうた）</h3>
+        <p>東京医科歯科大学卒業後、現在は東京科学大学（旧医科歯科大学）う蝕制御学分野医員。できるだけ歯を削らない、抜かない治療を専門にしています。</p>
+        <ul>
+          <li>歯科医師・歯科技工士</li>
+          <li>日本歯科保存学会 会員</li>
+          <li>日本接着歯学会 会員</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2><span>FLOW</span>初診の流れ</h2>
+    <div class="flow">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div><h4>ご予約</h4><p>お電話またはWeb予約システムから、ご都合の良い日時をお選びください。急なお痛みのご相談も可能な範囲で対応します。</p></div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div><h4>問診・カウンセリング</h4><p>気になる症状やご要望を伺います。「まずは相談だけ」でも構いません。</p></div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div><h4>検査・診断</h4><p>お口の状態を確認し必要に応じてレントゲン撮影等で検査・診断を行います。</p></div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">4</div>
+        <div><h4>治療計画のご説明</h4><p>保険診療・自由診療それぞれの選択肢と費用の目安をわかりやすくご説明し、ご納得いただいてから治療を開始します。</p></div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">5</div>
+        <div><h4>治療・メンテナンス</h4><p>治療後も定期検診でお口の健康を維持していただけるようサポートします。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2><span>ACCESS</span>アクセス・診療時間</h2>
+    <div class="access-grid">
+      <table class="access-table">
+        <tr><td>医院名</td><td>医療法人社団爽優会 石田歯科クリニック</td></tr>
+        <tr><td>住所</td><td>〒247-0056 神奈川県鎌倉市大船1-23-10 石田ビル2F</td></tr>
+        <tr><td>電話</td><td><a href="tel:0467473855">0467-47-3855</a></td></tr>
+        <tr><td>最寄駅</td><td>JR大船駅 東口より徒歩2分</td></tr>
+        <tr><td>診療時間</td><td>
+          月・火・水・金　10:00-12:30／14:00-16:30／17:00-19:00<br>
+          土　9:00-12:30<br>
+          休診：木曜、日曜・祝日
+        </td></tr>
+      </table>
+      <div class="map-frame">
+        <iframe src="https://www.google.com/maps?q=%E7%9F%B3%E7%94%B0%E6%AD%AF%E7%A7%91%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E9%8E%8C%E5%80%89%E5%B8%82%E5%A4%A7%E8%88%B91-23-10%20%E7%9F%B3%E7%94%B0%E3%83%93%E3%83%AB&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2><span>FAQ</span>よくあるご質問</h2>
+    <div class="faq-item">
+      <div class="faq-q">初めてですが、当日の予約はできますか？</div>
+      <div class="faq-a">初診随時受付しています。当日のご予約はお電話のみとなっておりますのでまずは一度ご連絡ください。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">初回の費用はどれくらいかかりますか？</div>
+      <div class="faq-a">3割負担の方で2,000〜5,000円程度です。検査・診断の結果に応じて前後いたしますのでご了承ください。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">クリーニングだけの予約も出来ますか？</div>
+      <div class="faq-a">もちろん可能です。クリーニング希望の方はお電話にてご予約を承っております。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">駐車場はありますか？</div>
+      <div class="faq-a">医院専用駐車場はございません。近隣にございますコインパーキングをご利用ください。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">インプラントの相談だけでも大丈夫ですか？</div>
+      <div class="faq-a">もちろん可能です。CT撮影を含めた相談から承っております。他院で治療中の方のセカンドオピニオンもご相談ください。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">クレジットカードやキャッシュレス決済は使えますか？</div>
+      <div class="faq-a">保険診療の窓口負担分・自由診療とも、クレジットカードやPayPay等のQRコード決済がご利用いただけます。</div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="wrap">
+    <h2><span>今なら初診随時受付中</span>まずはお気軽にご相談ください</h2>
+    <p style="font-size:13.5px;color:#e4f4f2;">お電話でも、24時間受付のWeb予約でもOK。ご都合の良い方法でどうぞ。</p>
+    <div class="final-cta-buttons">
+      <a class="btn btn-tel" href="tel:0467473855">📞 電話で予約する（0467-47-3855）</a>
+      <a class="btn btn-outline" href="http://www.supersaas.jp/schedule/idc/%E3%82%A2%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88" target="_blank" rel="noopener">🖥 Webから24時間予約する</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">医療法人社団爽優会 石田歯科クリニック</div>
+    <p>〒247-0056 神奈川県鎌倉市大船1-23-10 石田ビル2F　TEL：<a href="tel:0467473855">0467-47-3855</a></p>
+    <p style="margin-top:14px;">本ページは初診の方へのご案内ページです</p>
+    <p style="margin-top:6px;"><a href="https://www.ishidadental.info" target="_blank" rel="noopener">医院HPはこちら</a></p>
+    <p style="margin-top:14px;color:#7f9a99;">Copyright (C) Ishida Dental Clinic. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-tel" href="tel:0467473855">📞 電話予約</a>
+  <a class="btn btn-web" href="http://www.supersaas.jp/schedule/idc/%E3%82%A2%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88" target="_blank" rel="noopener">🖥 Web予約</a>
+</div>
+
+<script>
+(function(){
+  var track = document.getElementById('carouselTrack');
+  var dotsWrap = document.getElementById('carouselDots');
+  if(!track || !dotsWrap) return;
+  var slides = track.children.length;
+  var idx = 0;
+  var timer;
+
+  for(var i=0;i<slides;i++){
+    (function(i){
+      var d = document.createElement('span');
+      if(i===0) d.className='active';
+      d.addEventListener('click', function(){ goTo(i); resetTimer(); });
+      dotsWrap.appendChild(d);
+    })(i);
+  }
+
+  function update(){
+    track.style.transform = 'translateX(' + (-idx*100) + '%)';
+    var dots = dotsWrap.children;
+    for(var i=0;i<dots.length;i++){ dots[i].className = (i===idx) ? 'active' : ''; }
+  }
+  function goTo(i){ idx = (i + slides) % slides; update(); }
+  window.carouselMove = function(dir){ goTo(idx + dir); resetTimer(); };
+  function resetTimer(){ clearInterval(timer); timer = setInterval(function(){ goTo(idx + 1); }, 4500); }
+
+  resetTimer();
+})();
+</script>
+
+</body>
+</html>
